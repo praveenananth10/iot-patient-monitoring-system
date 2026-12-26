@@ -60,7 +60,7 @@ This project combines six progressive IoT engineering tasks into a single integr
 
 | System Architecture | Operational Workflow |
 | :---: | :---: |
-| ![System Architecture Diagram](screenshots/system_architecture_aiagram.jpeg) | ![Workflow Diagram](screenshots/workflow_diagram.jpeg) |
+| ![System Architecture Diagram](screenshots/system_architecture_diagram.png) | ![Workflow Diagram](screenshots/workflow_diagram.png) |
 
 ---
 
@@ -112,7 +112,7 @@ iot-patient-monitoring-system/
 
 | Task 4 OLED | Task 4 Serial Monitor |
 | :---: | :---: |
-| ![Task 4 OLED](screenshots/oled_output_task4.jpeg) | ![Task 4 Serial Monitor](screenshots/serialmoniter_task4.jpeg) |
+| ![Task 4 OLED](screenshots/oled_output_task4.jpeg) | ![Task 4 Serial Monitor](screenshots/serialmonitor_task4.jpeg) |
 
 ### Task 5 — Dynamic Adaptive Sampling
 | Auto Mode (`5 s` / `60 s`) | Manual Mode Override |
@@ -126,7 +126,7 @@ iot-patient-monitoring-system/
 ### Task 6 — Offline Fault Tolerance & Dual-MQTT Sync
 | Backoff & Buffered Sync | Dual-Device Publish | Recovery Log |
 | :---: | :---: | :---: |
-| ![Backoff and Sync](screenshots/serialmonitor_backoff_sync_task6.jpeg) | ![Dual Publish](screenshots/serialmonitor_dual_publish_task6.jpeg) | ![Recovery](screenshots/serialmonitor_recovery_task.jpeg) |
+| ![Backoff and Sync](screenshots/serialmonitor_backoff_sync_task6.jpeg) | ![Dual Publish](screenshots/serialmonitor_dual_publish_task6.jpeg) | ![Recovery](screenshots/serialmonitor_recovery_task6.jpeg) |
 
 ---
 
