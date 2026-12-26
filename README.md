@@ -133,7 +133,7 @@ iot-patient-monitoring-system/
 ## Setup & Testing Instructions
 
 ### Run Live Simulation
-1. Open the **Live Wokwi Simulation** link at the top of this README (no login required).
+1. Open the **Live Wokwi Simulation** link at the top of this README.
 2. Click **Play** to connect automatically to `Wokwi-GUEST` Wi-Fi and ThingsBoard Cloud (EU).
 
 ### Run Your Own Copy
