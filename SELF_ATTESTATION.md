@@ -19,8 +19,8 @@
   - [x] `ASSUMPTIONS.md`
   - [x] `SELF_ATTESTATION.md`
 - [x] **Diagrams & Verification Screenshots:** 24 screenshots (including system architecture diagram, workflow diagram, dashboards, OLED outputs, and Serial Monitor logs for Tasks 1–6) are organized in `screenshots/`.
-- [ ] **Public GitHub Repository:** Push all files and verify the repository URL in an Incognito browser window (no login required, all images rendering).
-- [ ] **Complete Project Report (PDF):** Final PDF report assembled and uploaded/linked in the portal.
+- [x] **Public GitHub Repository:** Push all files and verify the repository URL in an Incognito browser window (no login required, all images rendering).
+- [x] **Complete Project Report (PDF):** Final PDF report assembled and uploaded/linked in the portal.
 
 ---
 
